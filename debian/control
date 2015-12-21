@@ -4,7 +4,7 @@ Section: utils
 Maintainer: IME Packaging Team <pkg-ime-devel@lists.alioth.debian.org>
 Uploaders: Andrew Lee (李健秋) <ajqlee@debian.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
-Build-Depends: debhelper (>= 9),
+Build-Depends: debhelper (>= 9.20151219),
                autoconf,
                automake1.11,
                dh-autoreconf,
