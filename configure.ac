@@ -48,7 +48,7 @@ AC_TYPE_SIZE_T
 # Checks for libraries.
 
 SCIM_VERSION=1.0.0
-CHEWING_VERSION=0.3.4
+CHEWING_VERSION=0.4.0
 
 PKG_CHECK_MODULES(SCIM, [scim >= $SCIM_VERSION])
 
@@ -59,7 +59,7 @@ PKG_CHECK_MODULES(SCIM_GTKUTILS,[scim-gtkutils >= $SCIM_VERSION],
 
 AC_SUBST(SCIM_VERSION)
 
-PKG_CHECK_MODULES(CHEWING, [chewing = $CHEWING_VERSION])
+PKG_CHECK_MODULES(CHEWING, [chewing >= $CHEWING_VERSION])
 AC_SUBST(CHEWING_VERSION)
 
 AM_CONDITIONAL(SCIM_BUILD_SETUP, [test "$SCIM_HAS_GTKUTILS" = "yes"])
@@ -81,6 +81,7 @@ AC_SUBST(ac_aux_dir)
 # libtool option to control which symbols are exported
 # right now, symbols starting with _ are not exported
 LIBTOOL_EXPORT_OPTIONS='-export-symbols-regex "^[[^_]].*"'
+AC_SUBST(LIBTOOL_EXPORT_OPTIONS)
 
 # Extra args.
 AC_ARG_ENABLE(debug,
