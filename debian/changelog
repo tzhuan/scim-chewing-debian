@@ -1,3 +1,10 @@
+scim-chewing (0.5.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Remove upstream already applied patches.
+
+ -- ChangZhuo Chen (陳昌倬) <czchen@debian.org>  Fri, 13 May 2016 14:20:47 +0800
+
 scim-chewing (0.5.0-3) unstable; urgency=medium
 
   * Apply upstream patches to fix not working problem. (Closes: 824133)
