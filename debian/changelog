@@ -1,3 +1,9 @@
+scim-chewing (0.5.0-3) unstable; urgency=medium
+
+  * Apply upstream patches to fix not working problem. (Closes: 824133)
+
+ -- ChangZhuo Chen (陳昌倬) <czchen@debian.org>  Fri, 13 May 2016 09:37:20 +0800
+
 scim-chewing (0.5.0-2) unstable; urgency=medium
 
   * Do not recommend ttf-arphic-uming.
