@@ -1,0 +1,14 @@
+---
+Origin: https://github.com/chewing/scim-chewing/commit/437ef34fa496e60f6f508ff3d768a1cf8ea9676b
+Bug-Debian: https://bugs.debian.org/824133
+
+--- scim-chewing-0.5.0.orig/src/scim_chewing_imengine.cpp
++++ scim-chewing-0.5.0/src/scim_chewing_imengine.cpp
+@@ -601,7 +601,6 @@ bool ChewingIMEngineInstance::commit(Che
+     const char *zuin_str = chewing_bopomofo_String_static(ctx);
+     if (zuin_str) {
+         preedit_string += utf8_mbstowcs(zuin_str);
+-        chewing_free((char *) zuin_str);
+     }
+ 
+     chewing_interval_Enumerate(ctx);
