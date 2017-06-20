@@ -6,7 +6,7 @@ Uploaders: Andrew Lee (李健秋) <ajqlee@debian.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
 Build-Depends: debhelper (>= 9.20151219),
                autoconf,
-               automake1.11,
+               automake,
                dh-autoreconf,
                intltool,
                libchewing3-dev (>= 0.3.3),
@@ -15,7 +15,6 @@ Build-Depends: debhelper (>= 9.20151219),
                libltdl-dev,
                libscim-dev (>= 1.4.6),
                libtool,
-Build-Conflicts: autoconf2.13, automake1.4
 Standards-Version: 3.9.8
 Homepage: http://chewing.csie.net
 Vcs-Git: https://anonscm.debian.org/git/pkg-ime/scim-chewing.git
