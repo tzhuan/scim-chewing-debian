@@ -1,3 +1,13 @@
+scim-chewing (0.5.1-2) unstable; urgency=medium
+
+  * Use automake instead of automake1.11 (Closes: #865201).
+  * Bump compat to 10.
+  * Bump Standards-Version to 4.0.0.
+  * Enable hardening.
+  * Update Homepage.
+
+ -- ChangZhuo Chen (陳昌倬) <czchen@debian.org>  Tue, 20 Jun 2017 11:44:38 +0800
+
 scim-chewing (0.5.1-1) unstable; urgency=medium
 
   * New upstream release.
