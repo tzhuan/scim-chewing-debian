@@ -15,7 +15,7 @@ Build-Depends: debhelper (>= 10),
                libltdl-dev,
                libscim-dev (>= 1.4.6),
                libtool,
-Standards-Version: 3.9.8
+Standards-Version: 4.0.0
 Homepage: http://chewing.im
 Vcs-Git: https://anonscm.debian.org/git/pkg-ime/scim-chewing.git
 Vcs-Browser: https://anonscm.debian.org/git/pkg-ime/scim-chewing.git
