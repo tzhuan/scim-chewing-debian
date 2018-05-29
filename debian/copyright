@@ -1,4 +1,4 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: scim-chewing
 Upstream-Contact: https://groups.google.com/forum/#!forum/chewing-devel
 Source: https://github.com/chewing/scim-chewing
