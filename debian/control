@@ -4,7 +4,7 @@ Section: utils
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Uploaders: Andrew Lee (李健秋) <ajqlee@debian.org>,
            ChangZhuo Chen (陳昌倬) <czchen@debian.org>,
-Build-Depends: debhelper (>= 11),
+Build-Depends: debhelper (>= 13~),
                autoconf,
                automake,
                intltool,
