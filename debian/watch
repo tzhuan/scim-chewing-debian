@@ -1,2 +1,2 @@
-version=3
+version=4
 https://github.com/chewing/scim-chewing/releases .*/v(\d\S*).tar.gz
