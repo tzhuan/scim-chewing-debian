@@ -5,15 +5,15 @@ Source: https://github.com/chewing/scim-chewing
 
 Files: *
 Copyright: 2004-2012 Jim Huang <jserv@kaffe.org>
-	   2005-2008 Kanru Chen <kanru.96@stu.csie.ncnu.edu.tw>
-	   2006-2008 Jeff Chen  <wiz.chen@gmail.com>
-	   2006-2008 Caius Chance  <cchance@redhat.com>
-	   2012 Tz-Huan Huang <tzhuan@gmail.com>
+           2005-2008 Kanru Chen <kanru.96@stu.csie.ncnu.edu.tw>
+           2006-2008 Jeff Chen  <wiz.chen@gmail.com>
+           2006-2008 Caius Chance  <cchance@redhat.com>
+           2012 Tz-Huan Huang <tzhuan@gmail.com>
 License: GPL-2+
 
 Files: debian/*
 Copyright: 2004-2015 Andrew Lee (李健秋) <ajqlee@debian.org>
-	   2015-2022 ChangZhuo Chen (陳昌倬) <czchen@debian.org>
+           2015-2022 ChangZhuo Chen (陳昌倬) <czchen@debian.org>
 License: GPL-2+
 
 License: GPL-2+
