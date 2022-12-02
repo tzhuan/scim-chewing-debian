@@ -1,3 +1,21 @@
+scim-chewing (0.5.1-5) unstable; urgency=medium
+
+  * Team upload
+
+  [ Janitor ]
+  * debian/copyright:
+    - Use spaces rather than tabs to start continuation lines.
+  * Update watch file format version to 4.
+  * Bump debhelper from old 11 to 13.
+  * Set debhelper-compat version in Build-Depends.
+  * Set upstream metadata fields.
+  * Avoid explicitly specifying -Wl,--as-needed linker flag.
+
+  [ Gunnar Hjalmarsson ]
+  * Fix broken debian/watch
+
+ -- Gunnar Hjalmarsson <gunnarhj@debian.org>  Fri, 02 Dec 2022 02:12:32 +0100
+
 scim-chewing (0.5.1-4) unstable; urgency=medium
 
   Team upload
